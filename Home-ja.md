@@ -13,6 +13,8 @@
 | [SPORADIC-E](Sporadic-E-ja) | 地図上の Es スポット、両局の第 1 ホップ、マイデンヘッドグリッド上の Es 雲、自局の MUF |
 | [BENCHMARK Es](Benchmark-Es-ja) | ADIF ログ全体 (他局のログでも可) を使った検証台: 日別・時間別の QSO、セクター別スキップ、推定 foEs、マルチホップの検証、雲の移動 |
 | [BENCHMARK 50 MHz](Benchmark-50-ja) | 1 つまたは 2 つの ADIF ログによる 50 MHz のマルチホップ スポラディックE: メルカトル図法の地図、日と時刻、任意の foEs、WWL 付きのパス拡大表示、150 km 以内の QSO |
+| [イオノゾンデ](Ionosondes-ja) | GIRO イオノゾンデからリアルタイムの foEs、foF2、MUF(D)、24 時間のグラフ、開くバンド付きのスポラディックE の MUF、スポットとの比較 |
+| [Es 雲の時間変化](Es-Clouds-Over-Time-ja) | Chartier 2022 の方法によるステップごとの Es 雲: セルごとの最低 foEs と NmE、セッションのスポット、ADIF ログ、CSV スポットから |
 | [F.A.I.](FAI-ja) | 2 局間の散乱点の Scatter trail と、地点検証付きの等反射線 (isoflection loci) |
 | [METEOR SCATTER](Meteor-Scatter-ja) | YA-MS プログラムのフル機能 (流星群の効率、レーダー、予報) |
 | [AURORA](Aurora-ja) | NOAA のオーロラオーバル、Kp、太陽風、オーロラの Scatter trail と等反射線、推奨方向 |
@@ -36,3 +38,7 @@
 - C. Cerrotta IC8TEM, G. Sartori IV3GTH, *METEOR-SCATTER* (YA-MS の出典)。
 
 完全な一覧はプログラムの「出典」タブにあります。
+
+## ライセンス
+
+E-LAYER ANALYZER はフリーソフトウェアで、ライセンスは **GNU GPL-3.0** (COPYING ファイル)、YA-MS と同じです。いかなる保証もなく配布されます。外部の情報源のデータはそれぞれの機関に属し、その条件に従います (たとえば GIRO のデータ: CC BY-NC-SA 4.0、非商用のみ)。
