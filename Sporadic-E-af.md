@@ -8,9 +8,10 @@
 
 'n Knoppie bo die kaart kies die aansig:
 
-- **Azimutaal - enkele sprong**: azimutale ekwidistante kaart gesentreer op jou stasie, vaste radius van 2500 km, met die sones van die IK3XTV-tabel (500 km minimum, 1500-2000 km optimaal, 2400 km maksimum vir 'n enkele sprong).
-- **Azimutaal - maksimum afstand (multi-sprong)**: dieselfde kaart met die skuifbalk **Maksimum afstand** (van 300 tot 20000 km, ook met die muiswieletjie); die grense van die dubbele (5000 km) en driedubbele sprong (6900 km) verskyn ook, sodat die verloop van multi-sprong gevolg kan word.
-- **Reghoekig**: die vorige wêreldkaart, met die knoppies Europa en Wêreld.
+- **Azimutaal**: azimutale ekwidistante kaart gesentreer op jou stasie, met die **zoem**-skuifbalk (300 tot 20000 km vanaf die middel, ook met die muiswiel).
+- **Mercator**: die wêreldkaart, met die knoppies Europa en Wêreld.
+
+In albei projeksies word die **afstandsirkels van Flavio IK3XTV** om die stasie geteken: 500 km (minimum enkele sprong), 1500-2000 km (optimum), 2400 km (maksimum enkele sprong), 5000 km (maksimum dubbele sprong) en 6900 km (maksimum drievoudige sprong).
 
 In die azimutale aansigte wys die strepieringe die **km vanaf die middel** (die stap verander met die zoem), die rand merk die maksimum afstand wat gewys word, en die muiswyser gee die afstand en azimut vanaf die middel.
 
@@ -75,6 +76,8 @@ In die suboortjie **Multi-sprongvoorlopers** soek die program die multi-sprongke
 - **WAARSKUWING** as die middelspronge deur wolke gedek is, **VOORLOPER** as slegs sones sonder waarnemers ontbreek.
 - In INSTELLINGS is daar die **kennisgewing** bo (en opsioneel 'n venster) vir die WAARSKUWINGS wat jou raak.
 - Kettings wat **in die oop see** aankom of waar daar geen stasies is nie (CALL3 en spots), word nie gewys nie.
+- **Gelyke dubbele sprong** (vanaf weergawe 0.6.3, spronge «2 =»): tot ongeveer 4700 km, byvoorbeeld na Kasakstan, met die wolk op 'n kwart van die roete soos in die metode ITU-R P.534-6.
+- Die oortjie **SPRONGTABEL** som op hoeveel spronge op 50 MHz nodig is van 500 tot 12000 km, met elke sprong se foEs en die bronne.
 - **Voetspoor van my sein op 6 m** (pienk punte): waar jou sein op 50 MHz ná 2-5 spronge land, oor die wolke van die laaste 30 minute wat uit die spots van alle bande (28-144 MHz) en uit die ionosondes geskat is; slegs waar daar stasies is.
 
 ![Korridor](https://raw.githubusercontent.com/ic8tem/E-LAYER-ANALYZER/ci-screenshots/chiaro/1o_catena_corridoio.png)
